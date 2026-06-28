@@ -1,0 +1,25 @@
+# gstack uses a global install — do not vendor skills into the repo
+.claude/skills/gstack/
+.agents/skills/gstack/
+.cursor/skills/gstack/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+*.swp
+.idea/
+.vscode/
+
+# Env and secrets
+.env
+.env.*
+!.env.example
+.gstack/
+
+# Node / Next
+node_modules/
+.next/
+out/
+data/
+*.log
+npm-debug.log*
